@@ -1,0 +1,20 @@
+test_approval_twice (test_cli.WorkflowTest.test_approval_twice) ... ok
+test_approve_valid (test_cli.WorkflowTest.test_approve_valid) ... ok
+test_approved_frozen (test_cli.WorkflowTest.test_approved_frozen) ... ok
+test_audit_content (test_cli.WorkflowTest.test_audit_content) ... ok
+test_duplicate_create (test_cli.WorkflowTest.test_duplicate_create) ... ok
+test_incomplete_rejected (test_cli.WorkflowTest.test_incomplete_rejected) ... ok
+test_initial_pending (test_cli.WorkflowTest.test_initial_pending) ... ok
+test_missing_case (test_cli.WorkflowTest.test_missing_case) ... ok
+test_renewal_checklist (test_cli.WorkflowTest.test_renewal_checklist) ... ok
+test_repeated_evidence_no_duplicate_audit (test_cli.WorkflowTest.test_repeated_evidence_no_duplicate_audit) ... ok
+test_review_actor_required (test_cli.WorkflowTest.test_review_actor_required) ... ok
+test_review_never_auto_approves (test_cli.WorkflowTest.test_review_never_auto_approves) ... ok
+test_sql_parameterization (test_cli.WorkflowTest.test_sql_parameterization) ... ok
+test_stale_review_rejected (test_cli.WorkflowTest.test_stale_review_rejected) ... ok
+test_wrong_document (test_cli.WorkflowTest.test_wrong_document) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.249s
+
+OK
